@@ -29,5 +29,5 @@ python smart_calculator.py
 ```
 
 ## Author
-B.Tech AIML Student raju
+B.Tech AIML Student: raju jadhav
 
